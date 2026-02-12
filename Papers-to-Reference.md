@@ -5,16 +5,16 @@
 - [probabilistic_logic_programming_problog.pdf](https://github.com/user-attachments/files/25274310/probabilistic_logic_programming_problog.pdf)
 - [survery_from_music_context_data.pdf](https://github.com/user-attachments/files/25274318/survery_from_music_context_data.pdf)
 
-## Citations
+# Citations
 
 Here are the research references underpinning each component:
 
-### Key Compatibility — Krumhansl-Kessler Profiles
+## Key Compatibility — Krumhansl-Kessler Profiles
 
 Krumhansl, C. L. (1990). Cognitive Foundations of Musical Pitch. Oxford University Press.
 The 12-element probe-tone rating profiles (major and minor) are from Chapter 2. Inter-key similarity = Pearson correlation between rotated profiles.
 
-### Tempo Compatibility — Weber's Law
+## Tempo Compatibility — Weber's Law
 
 Drake, C. & Botte, M.-C. (1993). "Tempo sensitivity in auditory sequences: Evidence for a multiple-look model." Perception & Psychophysics, 54(3), 277–286.
 JND for tempo ≈ 4% of reference BPM. We use Gaussian decay with σ = 3 × JND.
